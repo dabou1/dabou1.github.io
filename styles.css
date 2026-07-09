@@ -156,3 +156,7 @@ section { padding: 96px 0; }
 .timeline-item ul { margin-left: 20px; }
 .timeline-item li { margin-bottom: 6px; }
 .timeline-item-compact { opacity: 0.85; }
+
+.education-card { margin-bottom: 24px; }
+.cert-list { margin-left: 20px; }
+.cert-list li { margin-bottom: 10px; }
