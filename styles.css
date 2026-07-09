@@ -149,3 +149,10 @@ section { padding: 96px 0; }
 @media (max-width: 768px) {
   .project-grid { grid-template-columns: 1fr; }
 }
+
+.timeline-item { border-left: 3px solid var(--color-accent); padding-left: 24px; margin-bottom: 40px; }
+.timeline-header h3 { font-size: 1.2rem; margin-bottom: 4px; }
+.timeline-meta { color: rgba(26, 26, 26, 0.6); font-size: 0.9rem; margin-bottom: 12px; }
+.timeline-item ul { margin-left: 20px; }
+.timeline-item li { margin-bottom: 6px; }
+.timeline-item-compact { opacity: 0.85; }
