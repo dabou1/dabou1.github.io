@@ -114,3 +114,6 @@ section { padding: 96px 0; }
   .hero-photo img { width: 200px; height: 200px; }
   .hero-ctas { justify-content: center; }
 }
+
+.about-bio { max-width: 720px; margin-bottom: 24px; font-size: 1.05rem; }
+.languages { margin-top: 16px; color: rgba(26, 26, 26, 0.7); font-size: 0.9rem; }
