@@ -120,3 +120,32 @@ section { padding: 96px 0; }
 
 .skill-group { margin-bottom: 32px; }
 .skill-group h3 { font-size: 1.1rem; margin-bottom: 4px; }
+
+.project-featured { margin-bottom: 40px; }
+.project-featured-header { margin-bottom: 8px; }
+.project-subtitle { color: rgba(26, 26, 26, 0.6); font-style: italic; margin-bottom: 16px; }
+.project-summary { margin-bottom: 16px; font-weight: 500; }
+.project-bullets { margin: 0 0 20px 20px; }
+.project-bullets li { margin-bottom: 8px; }
+.gallery {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 20px 0 8px;
+  margin-top: 24px;
+}
+.gallery img {
+  flex: 0 0 auto;
+  width: 320px;
+  border-radius: 8px;
+  scroll-snap-align: start;
+  box-shadow: 0 4px 16px rgba(11, 37, 69, 0.1);
+}
+.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px; }
+.project-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.project-card p { margin-bottom: 12px; color: rgba(26, 26, 26, 0.75); }
+
+@media (max-width: 768px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
