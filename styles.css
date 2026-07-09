@@ -160,3 +160,7 @@ section { padding: 96px 0; }
 .education-card { margin-bottom: 24px; }
 .cert-list { margin-left: 20px; }
 .cert-list li { margin-bottom: 10px; }
+
+footer { padding: 96px 0 48px; text-align: center; }
+.contact-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin: 24px 0 32px; align-items: center; }
+.copyright { color: rgba(26, 26, 26, 0.5); font-size: 0.85rem; }
