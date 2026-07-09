@@ -207,13 +207,20 @@ Certifications:
   - Nav collapses to hamburger menu below ~768px
   - Project cards stack to a single column on small screens
 
-## Assets Needed Before Launch
+## Assets (in place)
 
-- [ ] Profile photo (hero/about section) — not yet provided
-- [ ] MedSight screenshots saved to `/assets/medsight/` — provided in chat,
-      need to be saved as files
-- [ ] Resume PDF saved to `/assets/` — provided in chat (`Abdulraheem_Daboul_CV.pdf`),
-      needs to be saved as a file
+All assets are saved under `/assets`:
+
+- Profile photo: `assets/Profile.png`
+- Resume PDF: `assets/Abdulraheem_Daboul_CV.pdf`
+- MedSight screenshots: `assets/medsight/` —
+  `login.png` (login screen), `docDash.png` (doctor diagnosis workspace),
+  `Result.png` (diagnosis result), `XAI.png` (Explainable AI overlay),
+  `admin.png` (admin dashboard), `adminAdd.png` (admin add-user modal),
+  `modelResults.png` / `modelResults2.png` (model test metrics, local vs.
+  federated), `nurse.png` / `nurse2.png` / `nurse3.png` (nurse patient
+  records / add patient), `patient.png` / `patientPDF.png` (patient reports
+  view).
 
 ## Out of Scope (for this version)
 
